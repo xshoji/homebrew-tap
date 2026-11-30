@@ -4,21 +4,21 @@ cask "sesnap" do
 
   on_macos do
     on_arm do
-      sha256 "98d3c1b5f167d8d939895f652b097fbdf02bbfbe8967e1a66a8606fa428a884c"
+      sha256 "4f2fd2cf1b7f337bbf0a2444faf9b094bfd97518da0de218b5ab884f1b1412bb"
       url "https://github.com/xshoji/sesnap/releases/download/v#{version}/sesnap_#{version}_macOS_arm64.zip"
     end
     on_intel do
-      sha256 "9f9ac3e7f61b6b9fe4209b9ca56503754e4e194015401cd27cfa081d9f58b321"
+      sha256 "d4011e5c3ba05e86fecb2e7d2db3f6b0ad532810de42a05b556a864581eb7e9e"
       url "https://github.com/xshoji/sesnap/releases/download/v#{version}/sesnap_#{version}_macOS_x86_64.zip"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f812a51cb91d85abba6aae0757e865fa332eda0dd672909d164913f33ec17204"
+      sha256 "ee52c633f966ad01dee664638a5a847b321d0f694f92364917befd4331cf17ca"
       url "https://github.com/xshoji/sesnap/releases/download/v#{version}/sesnap_#{version}_Linux_arm64.zip"
     end
     on_intel do
-      sha256 "34f986f2f7c81cccfe8601fcd84a86e5dd56356f3e69713d7485b02174d72e22"
+      sha256 "2327b58c52c4cca2fd90ff50bf8a978e68c060578f5ca29ffd1f4ba64607b340"
       url "https://github.com/xshoji/sesnap/releases/download/v#{version}/sesnap_#{version}_Linux_x86_64.zip"
     end
   end
